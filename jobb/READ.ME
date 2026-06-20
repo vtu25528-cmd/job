@@ -1,0 +1,108 @@
+# Job Opportunities Portal
+
+## Overview
+
+Job Opportunities Portal is a responsive front-end web application developed using HTML, CSS, and JavaScript. The application allows users to browse available jobs, search for positions, filter jobs by company and location, and navigate through listings using pagination.
+
+The project focuses on creating a clean, user-friendly interface while implementing essential front-end concepts such as API integration, dynamic content rendering, responsive design, dark mode, loading states, and error handling.
+
+---
+
+## Features
+
+### Job Listing Page
+
+Displays available job opportunities in a clean card-based layout.
+
+### Search Functionality
+
+Users can search for jobs using keywords.
+
+### Filter by Location
+
+Allows users to view jobs available in specific locations.
+
+### Filter by Company
+
+Users can filter job listings based on company names.
+
+### Pagination
+
+Jobs are displayed across multiple pages for better navigation and user experience.
+
+### Dark Mode
+
+Supports theme switching between dark and light modes using local storage.
+
+### Loading Skeletons
+
+Placeholder cards are shown while job data is loading.
+
+### Error Handling
+
+Displays meaningful error messages when data cannot be loaded.
+
+### Responsive Design
+
+Works smoothly across desktop, tablet, and mobile devices.
+
+---
+
+## Technologies Used
+
+* HTML5
+* CSS3
+* JavaScript (ES6)
+* Fetch API
+* Font Awesome
+
+---
+
+## Project Structure
+
+Job-Portal/
+
+├── index.html
+
+├── app.js
+
+├── css/
+
+│   ├── style.css
+
+│   └── responsive.css
+
+├── README.md
+
+└── .gitignore
+
+---
+
+## How to Run
+
+1. Open the project folder in Visual Studio Code.
+2. Open `index.html` using Live Server.
+3. Browse job listings and test the features.
+
+---
+
+## Learning Outcomes
+
+Through this project, I learned:
+
+* Working with APIs using Fetch
+* Dynamic rendering of data
+* DOM manipulation using JavaScript
+* Implementing search and filtering functionality
+* Pagination logic
+* Dark mode implementation
+* Responsive web design
+* Error handling techniques
+
+---
+
+## Author
+
+Namratha Reddy
+
+Front-End Developer Assessment Project

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Opportunities Portal</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                JobPortal
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#jobs">Jobs</a></li>
+                <li><a href="#search-section">Search</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="themeBtn">🌙</button>
+                <i class="fas fa-bars menu-icon" id="menuBtn"></i>
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Find Your Dream Job Today</h1>
+
+            <p>
+                Discover opportunities from top companies,
+                search jobs, filter by location and company,
+                and apply with confidence.
+            </p>
+
+            <a href="#jobs">
+                <button class="btn">
+                    Browse Jobs
+                </button>
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Search & Filters -->
+
+    <section id="search-section">
+
+        <h2>Search Opportunities</h2>
+
+        <div class="filters">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search Job Title..."
+            >
+
+            <select id="locationFilter">
+                <option value="">All Locations</option>
+            </select>
+
+            <select id="companyFilter">
+                <option value="">All Companies</option>
+            </select>
+
+        </div>
+
+    </section>
+
+    <!-- Loading Skeleton -->
+
+    <section id="loadingSection">
+
+        <div class="skeleton-grid">
+
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+
+        </div>
+
+    </section>
+
+    <!-- Error Message -->
+
+    <div id="errorMessage"></div>
+
+    <!-- Jobs Section -->
+
+    <section id="jobs">
+
+        <h2>Available Jobs</h2>
+
+        <div id="jobList" class="job-grid">
+
+        </div>
+
+    </section>
+
+    <!-- Pagination -->
+
+    <section class="pagination">
+
+        <button id="prevBtn">
+            Previous
+        </button>
+
+        <span id="pageNumber">
+            1
+        </span>
+
+        <button id="nextBtn">
+            Next
+        </button>
+
+    </section>
+
+    <!-- Contact -->
+
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <form id="contactForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Your Name"
+            >
+
+            <span class="error" id="nameError"></span>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Your Email"
+            >
+
+            <span class="error" id="emailError"></span>
+
+            <textarea
+                id="message"
+                rows="5"
+                placeholder="Your Message">
+            </textarea>
+
+            <span class="error" id="messageError"></span>
+
+            <button type="submit">
+                Send Message
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 Job Opportunities Portal.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
